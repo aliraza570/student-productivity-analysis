@@ -1,0 +1,32 @@
+============================================================
+FEATURE ENGINEERING SUMMARY
+============================================================
+
+Original Shape: (16000, 20)
+Final Shape: (16000, 18)
+
+Transformed Features: ['study_balance']
+
+Interaction Features: ['age_x_gender', 'age_x_study_hours_per_day', 'age_x_sleep_hours', 'age_x_phone_usage_hours', 'gender_x_study_hours_per_day', 'gender_x_sleep_hours', 'gender_x_phone_usage_hours', 'study_hours_per_day_x_sleep_hours', 'study_hours_per_day_x_phone_usage_hours', 'sleep_hours_x_phone_usage_hours']
+
+Dropped VIF Features: ['total_screen_time', 'study_hours_per_day', 'gender', 'phone_usage_hours', 'age_x_sleep_hours', 'age_x_study_hours_per_day', 'age_x_phone_usage_hours', 'age_x_gender', 'focus_efficiency', 'study_balance', 'study_hours_per_day_x_phone_usage_hours', 'gender_x_sleep_hours']
+
+Final VIF Statistics:
+                              Feature       VIF
+0                                 age  1.000889
+1                         sleep_hours  1.706865
+2                  social_media_hours  1.001046
+3                       youtube_hours  1.000950
+4                        gaming_hours  1.001194
+5                      breaks_per_day  1.001127
+6                    coffee_intake_mg  1.001560
+7                    exercise_minutes  1.000994
+8               assignments_completed  1.001210
+9               attendance_percentage  1.000815
+10                       stress_level  1.000937
+11                        focus_score  1.000625
+12                        final_grade  1.001427
+13       gender_x_study_hours_per_day  2.918630
+14         gender_x_phone_usage_hours  2.947017
+15  study_hours_per_day_x_sleep_hours  1.919701
+16    sleep_hours_x_phone_usage_hours  1.924949
